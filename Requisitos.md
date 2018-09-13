@@ -4,7 +4,7 @@ This wiki is used for developers and contributors working on the Workbox source 
 
 ## Instalacion
 
-- First read the [`CONTRIBUTING.md` file in the repo](https://github.com/GoogleChrome/workbox/)
+- Leer la documentación inicial (https://github.com/xanisu/documentation-template)
 - Raise an issue describing the changes you'd like to make and general approach
 - Get the thumbs up from the team
 - Raise a PR
