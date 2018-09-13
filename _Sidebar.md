@@ -2,17 +2,17 @@
 
 ***
 ### Software
-  * [Nodejs](https://gephi.org/users/install/)
-  * [Gulp](https://gephi.org/users/install/)
-  * [Electron](https://gephi.org/users/install/)
+  * [Nodejs](https://github.com/xanisu/documentation-template/)
+  * [Gulp](https://github.com/xanisu/documentation-template/)
+  * [Electron](https://github.com/xanisu/documentation-template/)
 
 ### Manuales
-  * [Añadir contenidos](https://gephi.org/users/install/)
-    1. - [Editar un contenido](https://gephi.org/users/install/)
-    2. - [Crear un contenido](https://gephi.org/users/install/)
-    3. - [Vincular un contenido](https://gephi.org/users/install/)
-  * [¿Cómo añadir una nueva página?](https://gephi.org/users/install/)
-  * [¿Cómo crear una landing?](https://gephi.org/users/install/)
+  * [Añadir contenidos](https://github.com/xanisu/documentation-template/)
+    1. - [Editar un contenido](https://github.com/xanisu/documentation-template/)
+    2. - [Crear un contenido](https://github.com/xanisu/documentation-template/)
+    3. - [Vincular un contenido](https://github.com/xanisu/documentation-template/)
+  * [¿Cómo añadir una nueva página?](https://github.com/xanisu/documentation-template/)
+  * [¿Cómo crear una landing?](https://github.com/xanisu/documentation-template/)
 ***
 
 ## Entornos
@@ -21,12 +21,12 @@
 * [PRO](https://www.logismarket.es)
 
 ## Documentación del proyecto
-* [Maqueta](https://gephi.org/users/install/)
-* [Funcional](https://gephi.org/users/install/)
-* [SEO](https://gephi.org/users/install/)
+* [Maqueta](https://github.com/xanisu/documentation-template/)
+* [Funcional](https://github.com/xanisu/documentation-template/)
+* [SEO](https://github.com/xanisu/documentation-template/)
 
 ## Gestión del proyecto
-* [Redmine](https://gephi.org/users/install/)
-* [Trello](https://gephi.org/users/install/)
-* [Clockify](https://gephi.org/users/install/)
+* [Redmine](https://github.com/xanisu/documentation-template/)
+* [Trello](https://github.com/xanisu/documentation-template/)
+* [Clockify](https://github.com/xanisu/documentation-template/)
 
