@@ -6,7 +6,7 @@ Aenean venenatis hendrerit posuere. Integer congue pretium urna, sit amet pharet
 
 **Compiladores**
 * [Nodejs](https://nodejs.org/es/)
-* [Gulp](https://gulpjs.com/) 8.12]
+* [Gulp](https://gulpjs.com/) 
 
 
 
